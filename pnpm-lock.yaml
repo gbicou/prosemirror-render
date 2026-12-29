@@ -232,8 +232,8 @@ importers:
         specifier: 21.0.4
         version: 21.0.4
       rollup-plugin-node-externals:
-        specifier: 8.1.2
-        version: 8.1.2(rollup@4.71.1)
+        specifier: 9.0.3
+        version: 9.0.3(rollup@4.71.1)(vite@8.3.7(@types/node@24.13.3)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -5247,11 +5247,17 @@ packages:
       '@typescript/typescript6':
         optional: true
 
-  rollup-plugin-node-externals@8.1.2:
-    resolution: {integrity: sha512-EuB6/lolkMLK16gvibUjikERq5fCRVIGwD2xue/CrM8D0pz5GXD2V6N8IrgxegwbcUoKkUFI8VYCEEv8MMvgpA==}
-    engines: {node: '>= 21 || ^20.6.0 || ^18.19.0'}
+  rollup-plugin-node-externals@9.0.3:
+    resolution: {integrity: sha512-El0PkbfdCmusJV+CfSDMxkWoG47rA4o4Wt43kslHK/F79YtWH/jc3H/AEZSZj2e7DuDvn4qHwMzbxJOUuhsGlA==}
+    engines: {node: '>= 24'}
     peerDependencies:
       rollup: ^4.0.0
+      vite: '>=5.0.0'
+    peerDependenciesMeta:
+      rollup:
+        optional: true
+      vite:
+        optional: true
 
   rollup-plugin-visualizer@7.3.0:
     resolution: {integrity: sha512-m0NuTHu7vRzNVEQexWaj8BqXNBl9Jhj2OGbD7zW5qfXzxMAEUH/nlyIjcpfwchk3gbD1dTBq0Z18AjTWm9Feow==}
@@ -11998,9 +12004,10 @@ snapshots:
     optionalDependencies:
       '@babel/code-frame': 8.1.8
 
-  rollup-plugin-node-externals@8.1.2(rollup@4.71.1):
-    dependencies:
+  rollup-plugin-node-externals@9.0.3(rollup@4.71.1)(vite@8.3.7(@types/node@24.13.3)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)):
+    optionalDependencies:
       rollup: 4.71.1
+      vite: 8.3.7(@types/node@24.13.3)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
 
   rollup-plugin-visualizer@7.3.0(rolldown@1.2.19)(rollup@4.71.1):
     dependencies:
