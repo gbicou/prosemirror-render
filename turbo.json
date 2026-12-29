@@ -31,5 +31,6 @@
       "persistent": true
     }
   },
-  "globalEnv": ["VERCEL", "GITHUB_ACTIONS"]
+  "globalEnv": ["VERCEL", "GITHUB_ACTIONS"],
+  "globalPassThroughEnv": ["ENABLE_EXPERIMENTAL_COREPACK"]
 }
