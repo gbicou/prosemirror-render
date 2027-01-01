@@ -16,7 +16,7 @@
     "@vitest/eslint-plugin": "1.6.30",
     "@vue/eslint-config-typescript": "14.9.0",
     "eslint": "10.17.0",
-    "eslint-plugin-jsdoc": "63.0.13",
+    "eslint-plugin-jsdoc": "63.3.3",
     "eslint-plugin-unicorn": "68.0.0",
     "eslint-plugin-vue": "10.9.2",
     "typescript-eslint": "8.63.0",
