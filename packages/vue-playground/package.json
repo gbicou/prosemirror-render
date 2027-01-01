@@ -23,7 +23,7 @@
     "@bicou/eslint-config": "workspace:*",
     "@playwright/test": "1.61.1",
     "@tailwindcss/vite": "4.3.5",
-    "@vitejs/plugin-vue": "6.0.9",
+    "@vitejs/plugin-vue": "6.1.2",
     "autoprefixer": "10.5.2",
     "eslint": "10.17.0",
     "postcss": "8.5.35",
