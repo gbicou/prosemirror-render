@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@bicou/eslint-config": "workspace:*",
-    "@playwright/test": "1.61.1",
+    "@playwright/test": "1.66.1",
     "@tailwindcss/vite": "4.3.5",
     "@vitejs/plugin-vue": "6.0.9",
     "autoprefixer": "10.5.2",
